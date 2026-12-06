@@ -1,0 +1,39 @@
+.about-section {
+  background-color: #FDF2F4; /* Soft blush pink background */
+  color: #4A2C2A;            /* Rich chocolate brown text */
+  padding: 60px 20px;
+  text-align: center;        /* Centers the heading, paragraphs, and image */
+}
+
+.about-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  line-height: 1.2;
+  max-width: 550px;
+  margin: 0 auto 20px auto;
+}
+
+.about-paragraph {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 750px;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 40px auto;  /* Adds space below the image before the second paragraph */
+  box-shadow: 0 8px 24px rgba(74, 44, 42, 0.12); /* Soft brown shadow */
+}
+
+.about-paragraph-bottom {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;            /* Centers the bottom paragraph cleanly */
+}
