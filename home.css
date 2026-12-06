@@ -1,0 +1,53 @@
+  
+   body {
+  background-image: url("home\ background.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+}
+nav{
+    display:flex;
+    justify-content :center;
+    background-color :rgba(255,255,255, 0.4);
+   /* opacity : 10px;*/
+    padding: 10px  20px;
+    gap: 20px;
+    border : 2px solid brown;
+    border-radius : 70px;
+    width: 650px;
+    margin: auto;
+    backdrop-filter: blur(8px);
+}
+nav a {
+    text-decoration: none;
+    font-size: x-large;
+    color: darkred;
+    padding : 10px;
+}
+.text{
+  color:brown;
+  font-size:  80px; 
+  font-family: 'Time New Roman';
+   margin-left:150px;
+   margin-top: 150px;
+   margin-bottom: -10px;
+}
+.tagline{
+  word-spacing: 5px;
+  letter-spacing: 1px;
+  width: auto;
+  margin-left:150px;
+  margin-top:1px;
+  font-size:20px;
+  color:brown ;
+}
+.bake{
+  word-spacing: 30px;
+  letter-spacing: 2px;
+  margin-left:150px;
+  margin-top:1px;
+  font-size:medium;
+  color:brown ;
+}
